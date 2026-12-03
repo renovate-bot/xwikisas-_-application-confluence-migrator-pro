@@ -29,7 +29,7 @@
   </parent>
   <groupId>com.xwiki.confluencepro</groupId>
   <artifactId>application-confluence-migrator-pro</artifactId>
-  <version>1.44.0</version>
+  <version>1.44.1-SNAPSHOT</version>
   <name>Confluence Migrator Pro - Parent POM</name>
   <packaging>pom</packaging>
   <issueManagement>
@@ -40,7 +40,7 @@
     <connection>scm:git:git://github.com/xwikisas/application-confluence-migrator-pro.git</connection>
     <developerConnection>scm:git:git@github.com:xwikisas/application-confluence-migrator-pro.git</developerConnection>
     <url>https://github.com/xwikisas/application-confluence-migrator-pro/tree/master</url>
-    <tag>application-confluence-migrator-pro-1.44.0</tag>
+    <tag>application-confluence-migrator-pro-1.43.6</tag>
   </scm>
   <properties>
     <licensing.version>1.33.1</licensing.version>
