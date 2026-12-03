@@ -45,7 +45,7 @@
   <properties>
     <licensing.version>1.33.1</licensing.version>
     <xwiki.extension.category>application</xwiki.extension.category>
-    <confluence.version>9.96.7</confluence.version>
+    <confluence.version>9.97.0</confluence.version>
     <diagram.version>2.3.0</diagram.version>
     <macrojob.version>2.2.2</macrojob.version>
     <xwiki.enforcer.enforce-javase-dependencies.skip>true</xwiki.enforcer.enforce-javase-dependencies.skip>
