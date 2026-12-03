@@ -25,7 +25,7 @@
   <parent>
     <groupId>com.xwiki.confluencepro</groupId>
     <artifactId>application-confluence-migrator-pro</artifactId>
-    <version>1.43.7-SNAPSHOT</version>
+    <version>1.44.0</version>
   </parent>
   <packaging>pom</packaging>
   <artifactId>application-confluence-migrator-pro-reference-fixer-parent</artifactId>

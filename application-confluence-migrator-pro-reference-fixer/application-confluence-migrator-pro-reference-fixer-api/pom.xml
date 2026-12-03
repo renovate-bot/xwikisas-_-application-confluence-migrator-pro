@@ -25,7 +25,7 @@
   <parent>
     <groupId>com.xwiki.confluencepro</groupId>
     <artifactId>application-confluence-migrator-pro-reference-fixer-parent</artifactId>
-    <version>1.43.7-SNAPSHOT</version>
+    <version>1.44.0</version>
   </parent>
   <artifactId>application-confluence-migrator-pro-reference-fixer-api</artifactId>
   <name>Confluence Migrator Pro - Reference Fixer API</name>
@@ -90,7 +90,7 @@
     <dependency>
       <groupId>com.xwiki.confluencepro</groupId>
       <artifactId>application-confluence-migrator-pro-api</artifactId>
-      <version>1.43.7-SNAPSHOT</version>
+      <version>1.44.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
