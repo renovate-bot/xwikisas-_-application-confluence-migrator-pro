@@ -165,8 +165,8 @@ public class IncDrawIoMacroConverter extends AbstractMacroConverter
     private static String getDiagramName(Map<String, String> confluenceParameters)
     {
         return StringUtils.firstNonEmpty(
-            confluenceParameters.get("diagramDisplayName"),
-            confluenceParameters.get(DIAGRAM_NAME)
+            confluenceParameters.get(DIAGRAM_NAME),
+            confluenceParameters.get("diagramDisplayName")
         );
     }
 
